@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I'm Sorry Baby 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- FIRST PAGE -->
+    <div id="page1">
+        <h1>Hi Baby !</h1>
+        <p>Please type your name first</p>
+        <input type="text" id="nameInput" placeholder="Type your name here...">
+        <button onclick="showMessage()">Continue 💌</button>
+    </div>
+
+    <!-- SECOND PAGE -->
+    <div id="page2" class="hidden">
+        <h1 id="greeting"></h1>
+        <div class="message-box">
+            <p>I know I was wrong for lying, and I’m truly sorry. I just hope you won’t leave me again. I can let go of everything else, but not you. You are my partner in everything, the only one I have. I’m sorry, baby.
+</p>
+        </div>
+
+        <button class="forgive-btn" onclick="forgive()">Click if you forgive me 💖</button>
+        <p id="finalMessage" class="hidden"></p>
+    </div>
+
+</div>
+
+<!-- CONNECT TO JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
